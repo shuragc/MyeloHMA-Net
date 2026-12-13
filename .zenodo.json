@@ -1,0 +1,31 @@
+{
+  "title": "MyeloHMA-Net (v2.0.0): Purity-Invariant Pathway-Token Deep Learning for Hypomethylating Agent Response Across Myeloid Neoplasms",
+  "upload_type": "software",
+  "description": "<p>Official reproducible code, locked PyTorch model checkpoints (<code>myelohma_v2_locked.pt</code>, <code>myelohma_pretrained.pt</code>), bone marrow deconvolution reference matrices (<code>GSE116256</code>), curated 202-pathway sparse topology, publication audit tables (Tables 1–4 and S1–S5), and standalone zero-leakage single-patient inference CLI (<code>predict_single_patient.py</code>) accompanying the manuscript <em>Purity-Invariant Pathway-Token Deep Learning for Hypomethylating Agent Response Across Myeloid Neoplasms: Multi-Cohort Validation, Regimen Boundaries, and Reproducibility Audit</em>.</p><p><strong>Note on Data Governance:</strong> No raw third-party patient transcriptomes or restricted clinical records from GEO, BeatAML 2.0, TCGA-LAML, or FPMTB are redistributed in this archive; all public accessions and download/build scripts are provided for full end-to-end reproduction.</p>",
+  "creators": [
+    {
+      "name": "Guo, Chao",
+      "affiliation": "Department of Hematology / Translational Oncology"
+    }
+  ],
+  "license": "MIT",
+  "version": "2.0.0",
+  "keywords": [
+    "Myelodysplastic syndromes",
+    "Acute myeloid leukemia",
+    "Chronic myelomonocytic leukemia",
+    "Hypomethylating agents",
+    "Venetoclax",
+    "Pathway-token transformer",
+    "Bone marrow deconvolution",
+    "TRIPOD+AI",
+    "Zero-leakage benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/shuragc/MyeloHMA-Net",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+orig_cohort_v1,dbgap_rnaseq_sample,dbgap_subject_id,diseaseStageAtSpecimenCollection,currentStage,currentRegimen,cumulativeTreatmentRegimens,cumulativeTreatmentRegimenCount,responseToInductionTx,hma29_train_overlap,v2_clinical_response_status
+BeatAML2_HMA_mono,BA2887R,2038,Initial Diagnosis,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Donor Lymphocyte Infusion|FLAG-IDA (Cytarabine, Filgrastim, Fludarabine, Idarubicin)|Azacitidine|FLAG (Fludarabine, High-dose Cytarabine, G-CSF)|Radiation|Busulfan, Cyclophosphamide",8.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2446R,2429,Initial Diagnosis,Supportive/Palliative Care,Decitabine,"GCLAM (G-CSF, Cladribine, Cytarabine, and Mitoxantrone) |7+3 (Cytarabine, Idarubicin)|HiDAC|Decitabine",4.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2546R,2259,Initial Diagnosis,Consolidation,Decitabine,"7+3 (Cytarabine, Idarubicin)|Decitabine|Bu/Flu/TBI (Busulfan, Fludarabine, Total Body Irradiation)",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2681R,2288,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Azacitidine,"Cyclophosphamide, Fludarabine, TBI|FLAG-IDA (Cytarabine, Filgrastim, Fludarabine, Idarubicin)|Azacitidine",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2636R,2576,Initial Diagnosis,Salvage,Decitabine,"Hydroxyurea|Decitabine|Temozolomide, Vorinostat|Azacitidine, MLN4924",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2901R,2529,Initial Diagnosis,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Azacitidine|MEC (Cytarabine, Etoposide, Mitoxantrone)",4.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2908R,2516,Initial Diagnosis,Supportive/Palliative Care,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Azacitidine|Decitabine",4.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2872R,2415,Initial Diagnosis,Salvage,Decitabine,"3+7 (Cytarabine, Daunorubicin)|Decitabine|5+2 (Ara-C, Daunorubicin)",3.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2844R,2275,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Azacitidine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Azacitidine",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2714R,2366,Initial Diagnosis,Salvage,Azacitidine,"FLAG-IDA (Cytarabine, Filgrastim, Fludarabine, Idarubicin)|Azacitidine|SWOG S1203 (7+3 +/- Vorinostat)",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2494R,2246,Initial Diagnosis,Induction,Azacitidine,Azacitidine,1.0,Complete Response,0,Verified_Frontline_HMA_Mono (Too small n=2 -> Cohort withdrawn for clinical response)
+BeatAML2_HMA_mono,BA2868R,2442,Initial Diagnosis,Induction,Azacitidine,Azacitidine,1.0,Refractory,0,Verified_Frontline_HMA_Mono (Too small n=2 -> Cohort withdrawn for clinical response)
+BeatAML2_HMA_mono,BA2093R,2343,Initial Diagnosis,Salvage,Azacitidine,"HiDAC|FLAG-IDA (Cytarabine, Filgrastim, Fludarabine, Idarubicin)|Azacitidine|SWOG S1203 (7+3 +/- Vorinostat)|Bu/Cy/TBI",5.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2521R,2433,Initial Diagnosis,Post-Transplant Relapse,Azacitidine,"Azacitidine|MEC (Cytarabine, Etoposide, Mitoxantrone)|Sorafenib|Hydroxyurea|Busulfan, Cyclophosphamide|7+3 (Cytarabine, Idarubicin) plus Dasatinib ",6.0,Complete Response i,1,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2821R,2145,Initial Diagnosis,Consolidation,Azacitidine,"HiDAC|3+7 (Cytarabine, Daunorubicin)|Azacitidine|Hydroxyurea",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2685R,2266,Initial Diagnosis,Salvage,Decitabine,"Vidaza|Cytarabine|3+7 (Cytarabine, Daunorubicin)|Decitabine",4.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2211R,2471,Initial Diagnosis,Consolidation,Azacitidine,"Azacitidine|7+3 (Cytarabine, Idarubicin) plus Sorafenib",2.0,Complete Response i,1,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2528R,2531,Initial Diagnosis,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|Azacitidine",2.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2926R,2185,Initial Diagnosis,Symptom Control,Azacitidine,"7+3 (Cytarabine, Idarubicin)|CLAG (Cladribine, Cytarabine, Filgrastim)|Azacitidine",3.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2728R,2094,Initial Diagnosis,Maintenance,Azacitidine,"Azacitidine|SWOG S0919 (Ida/Ara+Pravastatin) |Busulfan, Cyclophosphamide",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3410R,2695,Initial Diagnosis,Supportive/Palliative Care,Decitabine,"7+3 (Cytarabine, Idarubicin)|Decitabine",2.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3435R,2613,Initial Diagnosis,Salvage,Decitabine,"Decitabine|Azacitidine, BI 836858 (anti-CD33)",2.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3315R,2812,Initial Diagnosis,Salvage,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Decitabine",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3395R,2771,Residual,Re-induction,Decitabine,"7+3 (Cytarabine, Idarubicin)|Azacitidine|Azacitidine, Lenalidomide|Decitabine",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2921R,2466,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,"7+3 (Cytarabine, Idarubicin)|Azacitidine",2.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2360R,2298,Residual,Induction,Decitabine,Decitabine,1.0,Refractory,1,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2802R,2005,Residual,Salvage,Decitabine,"7+3 (Cytarabine, Idarubicin)|Sunitinib|HAM (Cytarabine, Mitoxantrone)|FLAG-IDA (Cytarabine, Filgrastim, Fludarabine, Idarubicin)|Decitabine|Busulfan, Cyclophosphamide",6.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2421R,2195,Residual,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Azacitidine|MEC (Cytarabine, Etoposide, Mitoxantrone)|Decitabine",5.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2329R,2186,Residual,Salvage,Decitabine,"5+2 (Cytarabine, Idarubicin)|7+3 (Cytarabine, Idarubicin)|MEC (Cytarabine, Etoposide, Mitoxantrone)|Decitabine",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2308R,2248,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,"Dasatinib|7+3 (Cytarabine, Idarubicin)|Azacitidine|Decitabine",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2822R,2227,Residual,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|Azacitidine",2.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2727R,2510,Residual,Salvage,Decitabine,"GCLAM (G-CSF, Cladribine, Cytarabine, and Mitoxantrone) |7+3 (Cytarabine, Idarubicin)|Donor Lymphocyte Infusion|Azacitidine|FLAG (Fludarabine, High-dose Cytarabine, G-CSF)|Decitabine|Busulfan, Cyclophosphamide",7.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2080R,2135,Residual,Hypomethylating/Low Dose Cytarabine,Decitabine,"7+3 (Cytarabine, Idarubicin)|Cytarabine|Bortezomib|Decitabine|Fludarabine, Cytarabine",5.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2526R,2308,Residual,Hypomethylating/Low Dose Cytarabine,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Azacitidine|Decitabine|MEC, Lenalidomide",5.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2765R,2550,Residual,Salvage,Azacitidine,"Busulfan, Fludarabine|7+3 (Cytarabine, Idarubicin)|Azacitidine|CLAG-M (Cladribine, Cytarabine, Mitoxantrone, Filgrastim)",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2492R,2390,Residual,Salvage,Decitabine,"Bu/Cy/ATG|HiDAC|3+7 (Cytarabine, Daunorubicin)|Decitabine|Clofarabine, Cytarabine",5.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2417R,2333,Residual,Hypomethylating/Low Dose Cytarabine,Vidaza,"Vidaza|7+3 (Cytarabine, Idarubicin)|HiDAC",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2707R,2313,Relapse,Supportive/Palliative Care,Decitabine,"7+3 (Cytarabine, Idarubicin)|MiDAC|Decitabine",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2236R,2446,Relapse,Re-induction,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|FLAG-IDA (Cytarabine, Filgrastim, Fludarabine, Idarubicin)|Azacitidine|GCLAC (GCSF, Clofarabine & Cytarabine)|MEC (Cytarabine, Etoposide, Mitoxantrone)|Decitabine",7.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2841R,2274,Relapse,Salvage,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Donor Lymphocyte Infusion|GCLAC (GCSF, Clofarabine & Cytarabine)|MEC (Cytarabine, Etoposide, Mitoxantrone)|Decitabine|Fludarabine, Cyclophosphamide, TBI ",7.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2155R,2402,Relapse,Hypomethylating/Low Dose Cytarabine,Azacitidine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Azacitidine",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2218R,2282,Relapse,Salvage,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|ME (Etoposide, Mitoxantrone)|Decitabine",4.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3187R,2823,Relapse,Salvage,Decitabine,"7+3 (Cytarabine, Idarubicin)|HiDAC|Decitabine",3.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2858R,2087,Remission,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|Azacitidine",2.0,Complete Response,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2539R,2351,Remission,Maintenance,Azacitidine,"7+3 (Cytarabine, Idarubicin)|Azacitidine|SWOG S1203 (7+3 +/- Vorinostat)|MiDAC",4.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3322R,2009,Remission,Re-induction,Azacitidine,"5+2 (Cytarabine, Idarubicin)|7+3 (Cytarabine, Idarubicin)|Azacitidine",3.0,Refractory,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2764R,2209,Remission,Induction,Decitabine,Decitabine,1.0,Complete Response,1,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2995R,2281,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3230R,2777,Initial Diagnosis,Induction,Decitabine,Decitabine,1.0,UNKNOWN,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2375R,2330,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2594R,2554,Initial Diagnosis,Maintenance,Azacitidine,Azacitidine|Decitabine,2.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2948R,2279,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Decitabine,Azacitidine|Decitabine|Clofarabine,3.0,UNKNOWN,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2499R,2003,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2275R,2199,Initial Diagnosis,Induction,Decitabine,Decitabine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2870R,2364,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2520R,2400,Initial Diagnosis,Salvage,Decitabine,"Cytarabine|Decitabine|PF-04449913 (Hedgehog Inhibitor), LDAC",3.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2123R,2000,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2052R,2412,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2976R,2494,Initial Diagnosis,Maintenance,Azacitidine,Azacitidine,1.0,nan,1,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2113R,2088,Initial Diagnosis,Induction,Decitabine,Decitabine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2033R,2432,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Decitabine,Lenalidomide|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2867R,2116,Initial Diagnosis,Hypomethylating/Low Dose Cytarabine,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3010R,2478,Initial Diagnosis,Maintenance,Decitabine,Vidaza|Rituximab|Decitabine,3.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2132R,2140,Initial Diagnosis,Induction,Azacitidine,Azacitidine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2846R,2004,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Hydroxyurea|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2885R,2139,Initial Diagnosis,Induction,Azacitidine,Azacitidine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2724R,2041,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2175R,2382,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2454R,2234,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2135R,2547,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3133R,2747,Initial Diagnosis,Induction,Vidaza,Vidaza,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3152R,2758,Initial Diagnosis,Supportive/Palliative Care,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3245R,2829,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3269R,2622,Initial Diagnosis,Supportive/Palliative Care,Azacitidine,AG-221|Azacitidine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3449R,2609,Initial Diagnosis,Salvage,Decitabine,Vidaza|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3453R,2764,Initial Diagnosis,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3311R,2720,Initial Diagnosis,Induction,Azacitidine,Azacitidine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA3234R,2688,Initial Diagnosis,Induction,Azacitidine,Azacitidine,1.0,UNKNOWN,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2923R,2545,Residual,Supportive/Palliative Care,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2429R,2473,Residual,Hypomethylating/Low Dose Cytarabine,Decitabine,Azacitidine|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2412R,2260,Residual,Supportive/Palliative Care,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2722R,2244,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2251R,2334,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2623R,2049,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine|Momelotinib,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2394R,2381,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2981R,2156,Residual,Unknown,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2004R,2136,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2369R,2276,Residual,Supportive/Palliative Care,Vidaza,Vidaza,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2989R,2332,Residual,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2715R,2192,Residual,Supportive/Palliative Care,Decitabine,Vidaza|Decitabine,2.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2122R,2026,Remission,Hypomethylating/Low Dose Cytarabine,Azacitidine,Azacitidine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2481R,2159,nan,Induction,Decitabine,Decitabine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2860R,2413,nan,Induction,Azacitidine,Azacitidine,1.0,Unknown,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2143R,2127,nan,Hypomethylating/Low Dose Cytarabine,Decitabine,Decitabine,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_HMA_mono,BA2801R,2146,nan,Supportive/Palliative Care,Vidaza,Vidaza,1.0,nan,0,Excluded_Regimen_Stage_Mismatch
+BeatAML2_VenHMA,BA2479R,2362,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Complete Response,1,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA2798R,2395,Initial Diagnosis,Salvage,"Venetoclax (ABT-199), Azacitidine","AG-120|KB004|Lenalidomide|Venetoclax (ABT-199), Azacitidine|Decitabine",5.0,Refractory,0,Excluded_Salvage_or_Reinduction_or_Missing
+BeatAML2_VenHMA,BA3206R,2668,Initial Diagnosis,Salvage,"Decitabine, Venetoclax","7+3 (Cytarabine, Idarubicin)|HiDAC|Decitabine, Venetoclax",3.0,Refractory,0,Excluded_Salvage_or_Reinduction_or_Missing
+BeatAML2_VenHMA,BA3347R,2708,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Complete Response,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3277R,2818,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Complete Response,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3374R,2617,Initial Diagnosis,Salvage,"Venetoclax (ABT-199), Azacitidine","GCLAM (G-CSF, Cladribine, Cytarabine, and Mitoxantrone) |ADE (Cytarabine, Daunorubicin & Etoposide)|HiDAC|Venetoclax (ABT-199), Azacitidine|MEC (Cytarabine, Etoposide, Mitoxantrone)|Cytarabine, Methotrexate",6.0,Complete Response,0,Excluded_Salvage_or_Reinduction_or_Missing
+BeatAML2_VenHMA,BA3381R,2754,Initial Diagnosis,Re-induction,"Decitabine, Venetoclax","HiDAC + Midostaurin|Fludarabine, TBI|Azacitidine|7+3 (Cytarabine, Idarubicin) plus Midostaurin|Decitabine, Venetoclax",5.0,Complete Response,0,Excluded_Salvage_or_Reinduction_or_Missing
+BeatAML2_VenHMA,BA3305R,2634,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Complete Response,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3329R,2715,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine|Azacitidine",2.0,Refractory,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3422R,2636,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Complete Response,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3335R,2602,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Refractory,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3326R,2797,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Refractory,0,Included_Verified_Frontline_Induction_VenAZA
+BeatAML2_VenHMA,BA3123R,2611,Initial Diagnosis,Salvage,"Venetoclax (ABT-199), Azacitidine","Busulfan, Fludarabine|Venetoclax (ABT-199), Azacitidine|7+3 (Cytarabine, Daunorubicin) plus Glasdegib/placebo|MiDAC plus Glasdegib/placebo",4.0,Complete Response,0,Excluded_Salvage_or_Reinduction_or_Missing
+BeatAML2_VenHMA,BA2276R,2294,Initial Diagnosis,Unknown,"Decitabine, ABT-199","Decitabine, ABT-199|Hydroxyurea",2.0,nan,0,Excluded_Salvage_or_Reinduction_or_Missing
+BeatAML2_VenHMA,BA3251R,2815,Initial Diagnosis,Induction,"Venetoclax (ABT-199), Azacitidine","Venetoclax (ABT-199), Azacitidine",1.0,Unknown,0,Excluded_Salvage_or_Reinduction_or_Missing

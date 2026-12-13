@@ -1,0 +1,122 @@
+{
+  "Tier2_GSE77750_n32_Final": {
+    "n": 32,
+    "target_prevalence": 0.4062,
+    "mean_pred_raw": 0.6833,
+    "locked_threshold": 0.4306,
+    "raw_locked": {
+      "AUROC": 0.5506,
+      "Brier": 0.3128,
+      "ECE": 0.3005,
+      "Sens": 1.0,
+      "Spec": 0.0,
+      "BalAcc": 0.5
+    },
+    "unsupervised_logit_centered_0.5": {
+      "AUROC": 0.5506,
+      "Brier": 0.2435,
+      "ECE": 0.1189,
+      "Sens": 0.4615,
+      "Spec": 0.6316,
+      "BalAcc": 0.5466
+    },
+    "calibration_in_the_large": {
+      "AUROC": 0.5506,
+      "Brier": 0.2342,
+      "ECE": 0.0392,
+      "Sens": 0.4615,
+      "Spec": 0.6316,
+      "BalAcc": 0.5466
+    }
+  },
+  "Tier2_GSE77750_n32_Path": {
+    "n": 32,
+    "target_prevalence": 0.4062,
+    "mean_pred_raw": 0.6212,
+    "locked_threshold": 0.472,
+    "raw_locked": {
+      "AUROC": 0.5709,
+      "Brier": 0.2843,
+      "ECE": 0.215,
+      "Sens": 1.0,
+      "Spec": 0.0526,
+      "BalAcc": 0.5263
+    },
+    "unsupervised_logit_centered_0.5": {
+      "AUROC": 0.5709,
+      "Brier": 0.2466,
+      "ECE": 0.1108,
+      "Sens": 0.6154,
+      "Spec": 0.4211,
+      "BalAcc": 0.5182
+    },
+    "calibration_in_the_large": {
+      "AUROC": 0.5709,
+      "Brier": 0.2376,
+      "ECE": 0.0902,
+      "Sens": 0.6154,
+      "Spec": 0.4211,
+      "BalAcc": 0.5182
+    }
+  },
+  "Tier4A_BeatAML2_n47_Path": {
+    "n": 47,
+    "target_prevalence": 0.5106,
+    "mean_pred_raw": 0.3667,
+    "locked_threshold": 0.472,
+    "raw_locked": {
+      "AUROC": 0.6304,
+      "Brier": 0.2694,
+      "ECE": 0.1439,
+      "Sens": 0.0417,
+      "Spec": 0.8696,
+      "BalAcc": 0.4556
+    },
+    "unsupervised_logit_centered_0.5": {
+      "AUROC": 0.6304,
+      "Brier": 0.2482,
+      "ECE": 0.0798,
+      "Sens": 0.375,
+      "Spec": 0.6522,
+      "BalAcc": 0.5136
+    },
+    "calibration_in_the_large": {
+      "AUROC": 0.6304,
+      "Brier": 0.248,
+      "ECE": 0.0709,
+      "Sens": 0.375,
+      "Spec": 0.6522,
+      "BalAcc": 0.5136
+    }
+  },
+  "Tier4A_BeatAML2_n47_Final": {
+    "n": 47,
+    "target_prevalence": 0.5106,
+    "mean_pred_raw": 0.3892,
+    "locked_threshold": 0.4306,
+    "raw_locked": {
+      "AUROC": 0.5924,
+      "Brier": 0.262,
+      "ECE": 0.1474,
+      "Sens": 0.4583,
+      "Spec": 0.7826,
+      "BalAcc": 0.6205
+    },
+    "unsupervised_logit_centered_0.5": {
+      "AUROC": 0.5924,
+      "Brier": 0.2468,
+      "ECE": 0.0374,
+      "Sens": 0.5417,
+      "Spec": 0.5652,
+      "BalAcc": 0.5534
+    },
+    "calibration_in_the_large": {
+      "AUROC": 0.5924,
+      "Brier": 0.2466,
+      "ECE": 0.03,
+      "Sens": 0.5417,
+      "Spec": 0.5652,
+      "BalAcc": 0.5534
+    }
+  }
+}

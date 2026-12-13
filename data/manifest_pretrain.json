@@ -1,0 +1,468 @@
+{
+  "timestamp": "2026-12-08 22:44:19",
+  "stage": "pretrain",
+  "datasets": [
+    {
+      "accession": "GSE114922",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/matrix/GSE114922_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\GSE114922_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 8429,
+          "sha256": "afd27597e5b922a7",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/suppl/GSE114922_CPM_table.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\suppl\\GSE114922_CPM_table.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 18389006,
+          "sha256": "31436f6cdb3ed9bb",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/suppl/GSE114922_CPM_table_fractions.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\suppl\\GSE114922_CPM_table_fractions.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 6234703,
+          "sha256": "b5a609af89b06df5",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/suppl/GSE114922_Count_table.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\suppl\\GSE114922_Count_table.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 4178380,
+          "sha256": "fd72686b191a04c4",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/suppl/GSE114922_Count_table_fractions.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\suppl\\GSE114922_Count_table_fractions.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 1781029,
+          "sha256": "444bd719a7763114",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/suppl/GSE114922_TPM_table.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\suppl\\GSE114922_TPM_table.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 21305195,
+          "sha256": "d038c832716425c8",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114922/suppl/GSE114922_TPM_table_fractions.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE114922\\suppl\\GSE114922_TPM_table_fractions.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 7338989,
+          "sha256": "c131f4ece533a6f0",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 131,
+          "title": "RNA sequencing of bone marrow CD34+ hematopoietic stem and progenitor cells from patients with myelodysplastic syndrome and healthy controls",
+          "platform": "GPL20301",
+          "characteristics_keys": [
+            "cell type",
+            "disease status",
+            "gender",
+            "patient id",
+            "sf3b1 mutational status",
+            "srsf2 mutational status",
+            "tissue",
+            "u2af1 mutational status",
+            "zrsr2 mutational status"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE111085",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE111085",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111085/matrix/GSE111085_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE111085\\GSE111085_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 5475,
+          "sha256": "f055c8e71e9bc38f",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111085/suppl/GSE111085_MDS_genes_edgeR.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE111085\\suppl\\GSE111085_MDS_genes_edgeR.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 7709525,
+          "sha256": "d198656d6238c012",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111085/suppl/GSE111085_MDS_isoform_fpkm.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE111085\\suppl\\GSE111085_MDS_isoform_fpkm.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 7867938,
+          "sha256": "ff82910e77d8ad1a",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 67,
+          "title": "Distinct Transcriptomic and Exomic Abnormalities within Myelodysplastic Syndrome Marrow Cells",
+          "platform": "GPL11154",
+          "characteristics_keys": [
+            "cell type",
+            "disease status",
+            "myelodysplastic syndrome stage"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE183328",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE183328",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183328/matrix/GSE183328_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE183328\\GSE183328_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 4040,
+          "sha256": "958f9447370b5a7d",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183328/suppl/GSE183328_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE183328\\suppl\\GSE183328_RAW.tar",
+          "status": "downloaded",
+          "size_bytes": 29808640,
+          "sha256": "5a24c127fddfcadb",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183328/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE183328\\suppl\\filelist.txt",
+          "status": "downloaded",
+          "size_bytes": 262,
+          "sha256": "85991912b034609a",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 61,
+          "title": "The transcription factor DDIT3 is a Potential Driver of Dyserythropoiesis in Myelodysplastic Syndromes",
+          "platform": "GPL18573",
+          "characteristics_keys": [
+            "condition",
+            "facs gating",
+            "tissue"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE63569",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE63569",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63569/matrix/GSE63569_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE63569\\GSE63569_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 3387,
+          "sha256": "050bdd3027afeb93",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63569/suppl/GSE63569_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE63569\\suppl\\GSE63569_RAW.tar",
+          "status": "downloaded",
+          "size_bytes": 18631582,
+          "sha256": "73e9409663dda262",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63569/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE63569\\suppl\\filelist.txt",
+          "status": "downloaded",
+          "size_bytes": 2727,
+          "sha256": "68b90d12e87efe1c",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 17,
+          "title": "RNA sequencing of bone marrow CD34+ cells from myelodysplastic syndrome patients with and without SF3B1 mutation and from healthy controls",
+          "platform": "GPL11154",
+          "characteristics_keys": [
+            "cell type",
+            "disease status",
+            "mds subtype",
+            "sf3b1 status"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE159543",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE159543",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE159nnn/GSE159543/matrix/GSE159543_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE159543\\GSE159543_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 1872,
+          "sha256": "a0137061e853687f",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE159nnn/GSE159543/suppl/GSE159543_raw_feature_counts.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE159543\\suppl\\GSE159543_raw_feature_counts.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 6001374,
+          "sha256": "1bcc92c14ae1ee4f",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 14,
+          "title": "Transcriptome of ASXL1-mutant and ASXL1-wildtype chronic myelomonocytic leukemia",
+          "platform": "GPL20301",
+          "characteristics_keys": [
+            "cell selection",
+            "disease state",
+            "tissue"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE19429",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE19429",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE19nnn/GSE19429/matrix/GSE19429_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE19429\\GSE19429_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 48593222,
+          "sha256": "e9a4b4f5c0995f63",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 200,
+          "title": "Expression data from bone marrow CD34+ cells of MDS patients and healthy controls",
+          "platform": "GPL570",
+          "characteristics_keys": [
+            "cell type",
+            "disease status",
+            "disease subtype",
+            "genome/variation",
+            "tissue type"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE58831",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE58831",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE58nnn/GSE58831/matrix/GSE58831_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE58831\\GSE58831_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 31252880,
+          "sha256": "1eb98e51cc93ec7a",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 176,
+          "title": "Gene expression data from bone marrow CD34+ cells of patients with myelodysplastic syndromes (MDS) and healthy controls",
+          "platform": "GPL570",
+          "characteristics_keys": [
+            "cell type",
+            "disease status",
+            "tissue"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE15061",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE15061",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE15nnn/GSE15061/matrix/GSE15061_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\myeloid_pretrain\\GSE15061\\GSE15061_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 285383721,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 870,
+          "title": "Gene array prediction of AML transformation in MDS",
+          "platform": "GPL570",
+          "characteristics_keys": [
+            "disease state"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE116256",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE116256",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116256/matrix/GSE116256-GPL18573_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE116256\\GSE116256-GPL18573_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 6871,
+          "sha256": "17c69539ff35415d",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116256/matrix/GSE116256-GPL24106_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE116256\\GSE116256-GPL24106_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 2933,
+          "sha256": "7b6a06c2145154ee",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116256/suppl/GSE116256_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE116256\\suppl\\GSE116256_RAW.tar",
+          "status": "downloaded",
+          "size_bytes": 73246720,
+          "sha256": "a0e39144df227452",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE116nnn/GSE116256/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE116256\\suppl\\filelist.txt",
+          "status": "downloaded",
+          "size_bytes": 6182,
+          "sha256": "0f30b8a9a7f7d2b7",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 80,
+          "title": "Single-cell RNA-seq reveals AML hierarchies relevant to disease progression and immunity",
+          "platform": "GPL24106",
+          "characteristics_keys": [
+            "age",
+            "gender"
+          ]
+        },
+        {
+          "samples": 3,
+          "title": "Single-cell RNA-seq reveals AML hierarchies relevant to disease progression and immunity",
+          "platform": "GPL24106",
+          "characteristics_keys": [
+            "age",
+            "gender"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE178840",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE178840",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE178nnn/GSE178840/matrix/GSE178840_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE178840\\GSE178840_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 3905,
+          "sha256": "1516fe54e3cc8563",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE178nnn/GSE178840/suppl/GSE178840_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE178840\\suppl\\GSE178840_RAW.tar",
+          "status": "downloaded",
+          "size_bytes": 4659200,
+          "sha256": "116a6a9aa21328ab",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE178nnn/GSE178840/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE178840\\suppl\\filelist.txt",
+          "status": "downloaded",
+          "size_bytes": 3472,
+          "sha256": "8398783eefd02e54",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 51,
+          "title": "Next Generation Sequencing analysis to compare expression patterns of myeloid progenitors in healthy donors and MDS patients",
+          "platform": "GPL20301",
+          "characteristics_keys": [
+            "age",
+            "cell type",
+            "genotype",
+            "tissue"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE137429",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE137429",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137429/matrix/GSE137429_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE137429\\GSE137429_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 2366,
+          "sha256": "35f8f2901c0fb9af",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137429/suppl/GSE137429_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE137429\\suppl\\GSE137429_RAW.tar",
+          "status": "downloaded",
+          "size_bytes": 91985920,
+          "sha256": "0c4fce4d76206190",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137429/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\scrna_deconv_ref\\GSE137429\\suppl\\filelist.txt",
+          "status": "downloaded",
+          "size_bytes": 748,
+          "sha256": "431e4aa1485ab949",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 10,
+          "title": "Single Cell sequencing analysis of Bone Marrow samples",
+          "platform": "GPL18573",
+          "characteristics_keys": [
+            "genotype",
+            "sampletype",
+            "tissue"
+          ]
+        }
+      ]
+    }
+  ]
+}

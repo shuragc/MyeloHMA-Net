@@ -1,0 +1,10 @@
+Ablation_Arm,Feature_Set,Zenodo_5foldCV_AUROC,Zenodo_CI95,Zenodo_OS_Cindex,Zenodo_OS_HR,Zenodo_OS_p,BeatAML2_VenHMA_n13_AUROC,BeatAML2_VenHMA_Locked_Sens,GSE155431_n9_AUROC,ExVivo_Venetoclax_n142_rho,ExVivo_Venetoclax_p,ExVivo_Cytarabine_n126_rho
+1_Backbone_Only_LinearProbe,orig_14,0.605,"[0.448, 0.777]",0.4885,1.063,0.68074,0.525,0.25,0.5556,-0.4474,2.383e-08,-0.0745
+2_VenAxis14_Alone_NoBackbone,orig_14,0.8226,"[0.655, 0.950]",0.6298,0.6634,0.00914,0.65,0.5,0.5556,0.0746,0.3776,0.058
+3_VenAxis12_Intrinsic_Alone_NoBackbone,intrinsic_12,0.8038,"[0.640, 0.935]",0.6221,0.6738,0.01069,0.525,0.375,0.6111,-0.0367,0.6646,0.0515
+4_VenAxis9_Genes_Alone_NoBackbone,intrinsic_9,0.8239,"[0.697, 0.925]",0.6267,0.6949,0.0129,0.475,0.125,0.5556,-0.2723,0.001045,-0.0111
+5_Adapter_Orig14_WithPurity,orig_14,0.8214,"[0.657, 0.948]",0.6267,0.6766,0.01198,0.675,0.125,0.6111,0.076,0.3687,0.0541
+6_Adapter_NoHSPC13,no_hspc_13,0.7987,"[0.636, 0.929]",0.6104,0.6874,0.01551,0.55,0.0,0.5556,0.0671,0.4276,0.0866
+7_Adapter_PurityRobust12,intrinsic_12,0.805,"[0.642, 0.937]",0.6216,0.6724,0.01008,0.525,0.25,0.6111,-0.0194,0.819,0.0574
+8_Adapter_PurityRobust9,intrinsic_9,0.8264,"[0.704, 0.925]",0.6288,0.6973,0.01387,0.5,0.0,0.5556,-0.2775,0.0008264,-0.0193
+9_Adapter_LogitOnly_PurityRobust12,intrinsic_12,0.8025,"[0.641, 0.934]",0.6191,0.673,0.01023,0.525,0.25,0.6111,-0.0188,0.8239,0.0586

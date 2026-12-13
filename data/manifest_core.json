@@ -1,0 +1,403 @@
+{
+  "timestamp": "2026-12-08 23:02:20",
+  "stage": "core",
+  "datasets": [
+    {
+      "accession": "GSE281562",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE281562",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281562/matrix/GSE281562-GPL11154_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE281562\\GSE281562-GPL11154_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 4792,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281562/matrix/GSE281562-GPL21290_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE281562\\GSE281562-GPL21290_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 5413,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281562/suppl/GSE281562_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE281562\\suppl\\GSE281562_RAW.tar",
+          "status": "exists",
+          "size_bytes": 23869440,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281562/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE281562\\suppl\\filelist.txt",
+          "status": "exists",
+          "size_bytes": 6757,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 33,
+          "title": "Unique epigenomic signatures identify biologically significant subtypes of MDS and predict response to azacytidine [RNA-Seq]",
+          "platform": "GPL21290",
+          "characteristics_keys": [
+            "Sex",
+            "age",
+            "cell line",
+            "individual",
+            "responder",
+            "tissue"
+          ]
+        },
+        {
+          "samples": 50,
+          "title": "Unique epigenomic signatures identify biologically significant subtypes of MDS and predict response to azacytidine [RNA-Seq]",
+          "platform": "GPL21290",
+          "characteristics_keys": [
+            "Sex",
+            "age",
+            "cell line",
+            "individual",
+            "responder",
+            "tissue"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE274999",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE274999",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE274nnn/GSE274999/matrix/GSE274999_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE274999\\GSE274999_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 4240,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE274nnn/GSE274999/suppl/GSE274999_oralAZA-STAR-counts.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE274999\\suppl\\GSE274999_oralAZA-STAR-counts.txt.gz",
+          "status": "exists",
+          "size_bytes": 7516363,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 52,
+          "title": "Clinical response to azacitidine in MDS is associated with distinct DNA methylation changes in HSPCs [RNA-Seq]",
+          "platform": "GPL24676",
+          "characteristics_keys": [
+            "cell type",
+            "disease",
+            "group",
+            "tissue",
+            "treatment"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE76203",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE76203",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE76nnn/GSE76203/matrix/GSE76203_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE76203\\GSE76203_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 3711,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE76nnn/GSE76203/suppl/GSE76203_RAW.tar",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE76203\\suppl\\GSE76203_RAW.tar",
+          "status": "exists",
+          "size_bytes": 8601600,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE76nnn/GSE76203/suppl/filelist.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE76203\\suppl\\filelist.txt",
+          "status": "exists",
+          "size_bytes": 2354,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 33,
+          "title": "Integrative genomics identifies the molecular basis of resistance to Azacytidine therapy in Myelodysplastic Syndromes",
+          "platform": "GPL11154",
+          "characteristics_keys": [
+            "cell type",
+            "phenotype",
+            "tissue",
+            "treatment stage"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE272173",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE272173",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE272nnn/GSE272173/matrix/GSE272173_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE272173\\GSE272173_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 3925,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE272nnn/GSE272173/suppl/GSE272173_count.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE272173\\suppl\\GSE272173_count.txt.gz",
+          "status": "exists",
+          "size_bytes": 1739338,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 34,
+          "title": "Molecular profiling of pre-and post-5-azacytidine myelodysplastic syndrome samples identifies predictors of response",
+          "platform": "GPL20301",
+          "characteristics_keys": [
+            "cell line",
+            "cell type",
+            "tissue",
+            "treatment"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE77750",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE77750",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77750/matrix/GSE77750_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE77750\\GSE77750_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 3830167,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 42,
+          "title": "Identification of genes that may predict response to azacitidine treatment.",
+          "platform": "GPL10558",
+          "characteristics_keys": [
+            "age",
+            "diagnosis",
+            "gender"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE61162",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE61162",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61162/matrix/GSE61162_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE61162\\GSE61162_series_matrix.txt.gz",
+          "status": "exists",
+          "size_bytes": 3267,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61162/suppl/GSE61162_RPKM_samples.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\mds_hma_labeled\\GSE61162\\suppl\\GSE61162_RPKM_samples.txt.gz",
+          "status": "exists",
+          "size_bytes": 1367119,
+          "sha256": null,
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 14,
+          "title": "Specific molecular signatures underlie response to decitabine in CMML [RNA-seq]",
+          "platform": "GPL11154",
+          "characteristics_keys": [
+            "age",
+            "cell type",
+            "cytogenetics",
+            "gender",
+            "mutation",
+            "resonse to decitabine",
+            "response to decitabine",
+            "type of chronic myelomonocytic leukemia"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "BeatAML2",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/biodev/beataml2.0_data/main/beataml_drug_families.xlsx",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2\\beataml_drug_families.xlsx",
+          "status": "exists",
+          "size_bytes": 59330,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/biodev/beataml2.0_data/main/beataml_probit_curve_fits_v4_dbgap.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2\\beataml_probit_curve_fits_v4_dbgap.txt",
+          "status": "exists",
+          "size_bytes": 10375872,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/biodev/beataml2.0_data/main/beataml_waves1to4_counts_dbgap.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2\\beataml_waves1to4_counts_dbgap.txt",
+          "status": "exists",
+          "size_bytes": 122488199,
+          "sha256": null,
+          "note": ""
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/biodev/beataml2.0_data/main/beataml_waves1to4_sample_mapping.xlsx",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2\\beataml_waves1to4_sample_mapping.xlsx",
+          "status": "downloaded",
+          "size_bytes": 72038,
+          "sha256": "5581140cedd3348e",
+          "note": "[fetched via Git LFS media URL]"
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/biodev/beataml2.0_data/main/beataml_wes_wv1to4_mutations_dbgap.txt",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2\\beataml_wes_wv1to4_mutations_dbgap.txt",
+          "status": "downloaded",
+          "size_bytes": 3668996,
+          "sha256": "5a5a5eb8f492b138",
+          "note": "[fetched via Git LFS media URL]"
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/biodev/beataml2.0_data/main/beataml_wv1to4_clinical.xlsx",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\BeatAML2\\beataml_wv1to4_clinical.xlsx",
+          "status": "downloaded",
+          "size_bytes": 488278,
+          "sha256": "bc692f647f93945e",
+          "note": "[fetched via Git LFS media URL]"
+        }
+      ]
+    },
+    {
+      "accession": "Zenodo_17777357",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\Zenodo_17777357_VenHMA",
+      "files": [
+        {
+          "url": "https://zenodo.org/api/records/17777357/files/Raw_RNAseq_data.zip/content",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\Zenodo_17777357_VenHMA\\Raw_RNAseq_data.zip",
+          "status": "downloaded",
+          "size_bytes": 51466164,
+          "sha256": "ab571c6790797f09",
+          "note": ""
+        },
+        {
+          "url": "https://zenodo.org/api/records/17777357/files/File2_Log2CPM_filteredgenes_74pts.xlsx/content",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\Zenodo_17777357_VenHMA\\File2_Log2CPM_filteredgenes_74pts.xlsx",
+          "status": "downloaded",
+          "size_bytes": 9343952,
+          "sha256": "2af57bd2d2979286",
+          "note": ""
+        },
+        {
+          "url": "https://zenodo.org/api/records/17777357/files/File1_Cohort_annotation_113pts.xlsx/content",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\Zenodo_17777357_VenHMA\\File1_Cohort_annotation_113pts.xlsx",
+          "status": "downloaded",
+          "size_bytes": 27740,
+          "sha256": "a5bfed22c53568f6",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "accession": "GSE155431",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\GSE155431",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE155nnn/GSE155431/matrix/GSE155431_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\GSE155431\\GSE155431_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 3420,
+          "sha256": "141406fe402824c7",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE155nnn/GSE155431/suppl/GSE155431_responder_non_responder_genecounts_FAO.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\GSE155431\\suppl\\GSE155431_responder_non_responder_genecounts_FAO.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 767095,
+          "sha256": "3ba722049c3ae255",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 9,
+          "title": "Fatty acid metabolism mediates venetoclax resistance in acute myeloid leukemia stem cells",
+          "platform": "GPL16791",
+          "characteristics_keys": [
+            "cell type",
+            "disease state",
+            "group",
+            "sub-fraction"
+          ]
+        }
+      ]
+    },
+    {
+      "accession": "GSE156008",
+      "dir": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\GSE156008",
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156008/matrix/GSE156008_series_matrix.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\GSE156008\\GSE156008_series_matrix.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 4356,
+          "sha256": "2f48256d08e2f683",
+          "note": ""
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE156nnn/GSE156008/suppl/GSE156008_MB_RNAseq_geo.txt.gz",
+          "path": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\raw\\aml_hma_transfer\\GSE156008\\suppl\\GSE156008_MB_RNAseq_geo.txt.gz",
+          "status": "downloaded",
+          "size_bytes": 1357615,
+          "sha256": "7343a8409c64e74d",
+          "note": ""
+        }
+      ],
+      "matrix_summary": [
+        {
+          "samples": 24,
+          "title": "Fatty acid metabolism mediates venetoclax resistance in acute myeloid leukemia stem  cells",
+          "platform": "GPL16791",
+          "characteristics_keys": [
+            "cell type",
+            "sub-fraction"
+          ]
+        }
+      ]
+    }
+  ]
+}

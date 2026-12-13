@@ -1,0 +1,8 @@
+Variant,Part,Tier1_Macro5,Tier1_Micro140,GSE281562_PurityHet,PureCD34_to_BMMNC_GSE61162,Tier2_Microarray_n32,Tier2_Microarray_Strict22,Delta_Tier1_Macro5,Delta_Tier1_Micro140,Delta_GSE281562_PurityHet,Delta_PureCD34_to_BMMNC_GSE61162,Delta_Tier2_Microarray_n32,Delta_Tier2_Microarray_Strict22
+PartA_Ref_PathTransformer,A_BackboneAblation,0.6468,0.552,0.4784,0.6458,0.5425,0.5897,0.0,0.0,0.0,0.0,0.0,0.0
+PartA_No_Pretraining,A_BackboneAblation,0.6779,0.4082,0.5882,0.6875,0.6356,0.7094,0.0311,-0.1438,0.1098,0.0417,0.0931,0.1197
+PartA_No_PurityMixing,A_BackboneAblation,0.6635,0.5055,0.4424,0.6875,0.5749,0.5983,0.0167,-0.0465,-0.036,0.0417,0.0324,0.0086
+PartA_Marginal_DANN,A_BackboneAblation,0.6633,0.5416,0.4973,0.6667,0.6113,0.641,0.0165,-0.0104,0.0189,0.0209,0.0688,0.0513
+PartA_No_DomainAlign,A_BackboneAblation,0.6592,0.5464,0.4847,0.6875,0.6316,0.6325,0.0124,-0.0056,0.0063,0.0417,0.0891,0.0428
+PartA_No_DeconvToken,A_BackboneAblation,0.6615,0.541,0.4518,0.6458,0.5668,0.6239,0.0147,-0.011,-0.0266,0.0,0.0243,0.0342
+PartB_Full_MyeloHMA_Net,B_HybridFusion,0.7166,0.585,0.5286,0.6875,0.583,0.5812,0.0698,0.033,0.0502,0.0417,0.0405,-0.0085

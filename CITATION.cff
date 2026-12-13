@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use MyeloHMA-Net or the zero-leakage pan-myeloid HMA benchmark in your research, please cite this software release."
+type: software
+title: "MyeloHMA-Net: Purity-Invariant Pathway-Token Deep Learning for Hypomethylating Agent Response Across Myeloid Neoplasms"
+version: "2.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/shuragc/MyeloHMA-Net"
+authors:
+  - family-names: "Guo"
+    given-names: "Chao"
+    email: "guochao06CJFH@outlook.com"
+keywords:
+  - myelodysplastic syndromes
+  - acute myeloid leukemia
+  - chronic myelomonocytic leukemia
+  - hypomethylating agents
+  - venetoclax
+  - deep learning
+  - pathway-token transformer
+  - bone marrow deconvolution
+  - TRIPOD+AI
+abstract: >-
+  Zero-leakage single-sample transcriptomic deep learning framework (MyeloHMA-Net)
+  and reproducible multi-cohort benchmark (2,867 non-overlapping myeloid transcriptomes)
+  for predicting hypomethylating agent (azacitidine/decitabine) response across MDS,
+  CMML, and AML, defining the regimen-specific boundary under AML HMA+Venetoclax, and
+  providing standalone single-patient CPU/GPU inference tooling.

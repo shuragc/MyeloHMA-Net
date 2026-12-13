@@ -1,0 +1,40 @@
+{
+  "unlabeled_ssl_pretraining_profiles": 2000,
+  "labeled_clinical_unique_patients_total": 386,
+  "labeled_with_primary_response_endpoint": 278,
+  "tier1_hma_mono_rnaseq_patients": 140,
+  "tier1_cd34_only_patients": 126,
+  "tier1_bmmnc_cmml_patients": 14,
+  "tier1_true_disease_breakdown": {
+    "MDS": 97,
+    "CMML": 24,
+    "MDS/s-AML": 14,
+    "AML": 5
+  },
+  "tier2_microarray_patients": 32,
+  "tier4a_aml_exploratory_os_only_patients": 108,
+  "tier4a_beataml2_excluded_from_response": 47,
+  "tier4b_ven_hma_treated_patients_total": 106,
+  "tier4b_zenodo_broad_n68": 68,
+  "tier4b_zenodo_strict_no_MLFS_n59": 59,
+  "tier4b_external_gse270621_vendec": 21,
+  "tier4b_external_beataml2_verified_frontline": 8,
+  "tier4b_external_gse155431_lsc": 9,
+  "beataml2_paired_exvivo_unique_patients": 153,
+  "beataml2_exvivo_aza_n": 151,
+  "beataml2_exvivo_ven_n": 129,
+  "beataml2_exvivo_arac_n": 114,
+  "beataml2_exvivo_strictly_outside_ssl_n": 63,
+  "stability_and_negctrl_unique_nonoverlap_specimens": 222,
+  "negctrl_gse102976_lenalidomide_pre": 50,
+  "excluded_duplicates_or_untreated_or_mismatched": {
+    "GSE76203_PD7161_round2_duplicate": 1,
+    "GSE274999_post6cycle_pre_oralAZA": 8,
+    "Zenodo_untreated_exvivo_only": 6,
+    "BeatAML2_HMA_mono_regimen_stage_mismatch_response": 47,
+    "BeatAML2_VenHMA_salvage_reinduction_or_unlabeled": 7
+  },
+  "fpmtb_paired_exvivo_unique_patients": 106,
+  "fpmtb_exvivo_aza_dec_arac_len_n": 106,
+  "fpmtb_exvivo_ven_n": 82
+}

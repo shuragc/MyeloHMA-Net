@@ -1,0 +1,51 @@
+{
+  "canonical_genes": 17192,
+  "labeled_shape": [
+    379,
+    17192
+  ],
+  "pretrain_shape": [
+    2000,
+    17192
+  ],
+  "pretrain_cohort_counts": {
+    "GSE15061": 870,
+    "BeatAML2_unlabeled": 378,
+    "GSE19429": 200,
+    "GSE58831": 176,
+    "TCGA_LAML_unlabeled": 138,
+    "GSE114922": 90,
+    "GSE111085": 67,
+    "GSE178840": 51,
+    "GSE159543": 14,
+    "GSE77750_Healthy": 10,
+    "GSE281562_Healthy": 6
+  },
+  "exvivo_shape": [
+    146,
+    17192
+  ],
+  "stability_shape": [
+    267,
+    17192
+  ],
+  "stability_cohort_counts": {
+    "GSE138696_DEC_D0D8": 80,
+    "GSE102976_Lenalidomide": 74,
+    "GSE274999": 52,
+    "GSE76203": 33,
+    "GSE272173": 28
+  },
+  "orig_id_overlap_labeled_vs_pretrain": [],
+  "pimanda_lab_overlap_check": {
+    "n_GSE76203": 19,
+    "n_GSE274999": 18,
+    "max_pairwise_rank_corr": 0.9065,
+    "closest_pair": [
+      "GSE76203_PD7164",
+      "GSE274999_P25"
+    ],
+    "median_pairwise_rank_corr": 0.8447,
+    "suspected_duplicate_gt_0.97": false
+  }
+}

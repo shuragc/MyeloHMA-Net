@@ -1,0 +1,37 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw third-party datasets & large harmonized .h5ad matrices (not redistributed)
+data/raw/
+data/processed/*.h5ad
+data/non_sequencing/clinical_metadata/
+data/non_sequencing/gene_annotations/GPL*.soft.gz
+
+# Legacy / intermediate checkpoints (keep locked v2 + pretrained checkpoints only)
+models/myelohma_final_locked.pt
+models/myelohma_panmyeloid_ensemble.pt
+models/myelohma_tier1_ensemble.pt
+
+# Unpublished manuscript drafts & internal working docs
+manuscript/
+docs/
+figures/
+release/
+
+# Large intermediate prediction CSVs (publication tables in results/publication_tables/ are tracked)
+results/*.csv
+results/*.json
+!results/consort_flow_counts.json
+!results/phase0_leakage_and_overlap_audit.json
+!results/phase2a_pretrain_diagnostics.json
+!results/phase3b_calibration_audit.json
+!results/publication_tables/

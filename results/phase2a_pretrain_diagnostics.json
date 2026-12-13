@@ -1,0 +1,24 @@
+{
+  "n_unlabeled": 2000,
+  "n_genes": 17192,
+  "n_pathways": 202,
+  "n_sparse_edges": 17747,
+  "n_params": 131697,
+  "main_final_metrics": {
+    "epoch": 90,
+    "tr_loss": 0.6214,
+    "val_mpm": 0.08446,
+    "val_r2": 0.8095,
+    "purity_cos_z": 0.9889,
+    "purity_cos_raw": 0.9437
+  },
+  "no_purity_final_metrics": {
+    "epoch": 90,
+    "tr_loss": 0.3587,
+    "val_mpm": 0.076,
+    "val_r2": 0.8308,
+    "purity_cos_z": 0.8445,
+    "purity_cos_raw": 0.9437
+  },
+  "latent_MDS_vs_AML_linear_AUROC": 0.9983
+}

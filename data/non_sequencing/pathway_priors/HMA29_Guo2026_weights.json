@@ -1,0 +1,51 @@
+{
+  "model_name": "HMA-29",
+  "source": "Guo C, Gao Y, Ju Q, Li Z. Predicting response to hypomethylating agents in myeloid neoplasms: a robust model. Annals of Hematology (2026) 105:410. DOI: 10.1007/s00277-026-07137-3",
+  "origin_dir": "D:\\onedrive\\03-仓储\\01_文章\\11C_HMA_response",
+  "scoring_formula": "sum(expr_i * coef_i) over 29 genes (no intercept; log2-transformed counts or ComBat+limma normalized expression)",
+  "reported_cutoffs": {
+    "rnaseq_batch_adjusted": 0.6338387,
+    "microarray_gse77750": 0.5337593,
+    "rnaseq_unadjusted_log2": 0.717
+  },
+  "training_cohorts_n67": {
+    "GSE76203": {"n": 19, "responders": 13, "non_responders": 6, "disease": "MDS/CMML", "drug": "AZA"},
+    "GSE61162": {"n": 14, "responders": 8, "non_responders": 6, "disease": "CMML", "drug": "DEC"},
+    "BEATAML": {"n": 20, "responders": 11, "non_responders": 9, "disease": "AML", "drug": "AZA/DEC"},
+    "GSE272173": {"n": 14, "responders": 6, "non_responders": 8, "disease": "MDS", "drug": "AZA"}
+  },
+  "validation_cohort_used_for_selection": {
+    "GSE77750": {"n": 32, "responders": 13, "non_responders": 19, "reported_auc": 0.7045, "reported_p": 0.0527}
+  },
+  "weights": {
+    "DDX11": 0.011660188,
+    "TNPO3": -0.066005729,
+    "ABCA7": 0.086742025,
+    "MCM6": 0.038041418,
+    "CTTN": -0.054459855,
+    "HIRA": 0.039359242,
+    "POLE2": 0.003811435,
+    "MTMR4": -0.098772592,
+    "CNRIP1": 0.008533114,
+    "TNFAIP6": 0.020250119,
+    "DEK": 0.010190672,
+    "MIS18BP1": -0.006510425,
+    "DSCC1": 0.028731982,
+    "BMP2K": 0.001874367,
+    "GUCD1": -0.032661179,
+    "TAF5": 0.001210664,
+    "CENPH": -0.085657393,
+    "SLFN13": 0.053665369,
+    "PAQR4": 0.015677469,
+    "FCGR3B": 0.029809068,
+    "KIF15": 0.065335393,
+    "RAD21": 0.06532429,
+    "LOXHD1": -0.035869945,
+    "FEN1": 0.01083255,
+    "RNF26": -0.159675355,
+    "NFATC2IP": 0.037043701,
+    "CENPP": 0.069793713,
+    "EPHB4": 0.013549046,
+    "BLM": 0.010723163
+  }
+}

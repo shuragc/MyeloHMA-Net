@@ -1,0 +1,19 @@
+Cohort,Covariate,OR,CI_lo,CI_hi,PLR_p,Wald_p
+Zenodo_VenHMA (Primary_Parsimonious_4Clin),MyeloHMA-VenAdapter (per SD),2.9401,1.4188,6.0929,0.00113,0.00372
+Zenodo_VenHMA (Primary_Parsimonious_4Clin),bm_blast,0.9651,0.4695,1.9836,0.92179,0.92298
+Zenodo_VenHMA (Primary_Parsimonious_4Clin),mut_TP53,0.8368,0.0775,9.0317,0.88103,0.88327
+Zenodo_VenHMA (Primary_Parsimonious_4Clin),mut_NPM1,1.9697,0.2847,13.6298,0.47404,0.49218
+Zenodo_VenHMA (Primary_Parsimonious_4Clin),mut_IDH12,2.7901,0.6016,12.9399,0.17794,0.18993
+Zenodo_VenHMA (Full_Panel_8Clin),MyeloHMA-VenAdapter (per SD),3.1857,1.4658,6.9235,0.00075,0.00344
+Zenodo_VenHMA (Full_Panel_8Clin),bm_blast,1.008,0.4857,2.0918,0.98263,0.98292
+Zenodo_VenHMA (Full_Panel_8Clin),mut_TP53,0.9223,0.0747,11.3802,0.94878,0.9497
+Zenodo_VenHMA (Full_Panel_8Clin),mut_NPM1,2.6589,0.3536,19.9942,0.31316,0.34212
+Zenodo_VenHMA (Full_Panel_8Clin),mut_IDH12,2.313,0.4573,11.6994,0.29603,0.31063
+Zenodo_VenHMA (Full_Panel_8Clin),mut_TET2,0.4784,0.0893,2.5627,0.37573,0.3892
+Zenodo_VenHMA (Full_Panel_8Clin),mut_ASXL1,1.4291,0.1159,17.6144,0.76747,0.78053
+Zenodo_VenHMA (Full_Panel_8Clin),mut_RUNX1,1.8614,0.2895,11.9672,0.49002,0.51282
+Zenodo_VenHMA (Full_Panel_8Clin),mut_SRSF2,0.5617,0.0868,3.6339,0.52155,0.54489
+Tier1_MDS_CMML (n=30),MyeloHMA-Net (per SD),1.63,0.7163,3.7092,0.20088,0.24416
+Tier1_MDS_CMML (n=30),mut_TET2,1.4754,0.2476,8.7909,0.64755,0.66931
+Tier1_MDS_CMML (n=30),mut_ASXL1,0.9489,0.0396,22.7332,0.96846,0.9742
+Tier1_MDS_CMML (n=30),mut_TP53,1.7417,0.1336,22.7082,0.62047,0.67193

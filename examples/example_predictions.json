@@ -1,0 +1,170 @@
+{
+  "GSE274999_GSM8464175": {
+    "sample_id": "GSE274999_GSM8464175",
+    "canonical_gene_coverage_pct": 100.0,
+    "detected_input_scale": "Linear Counts / TPM (converted to CPM + log2(CPM+1))",
+    "prediction": {
+      "MyeloHMA_Net_Final_prob": 0.7181,
+      "MyeloHMA_PathTransformer_prob": 0.6345,
+      "ensemble_uncertainty_SD": 0.0489,
+      "locked_threshold_Final": 0.497,
+      "locked_threshold_PathTransformer": 0.4636,
+      "predicted_class": "Responder-like (High Confidence)",
+      "top_5_pro_sensitivity_pathways": [
+        {
+          "pathway": "HALLMARK::Complement",
+          "ig_contribution": 0.04492
+        },
+        {
+          "pathway": "HALLMARK::IL-6/JAK/STAT3 Signaling",
+          "ig_contribution": 0.03306
+        },
+        {
+          "pathway": "HALLMARK::KRAS Signaling Dn",
+          "ig_contribution": 0.02237
+        },
+        {
+          "pathway": "HALLMARK::Inflammatory Response",
+          "ig_contribution": 0.0216
+        },
+        {
+          "pathway": "REACTOME::Chemokine Receptors Bind Chemokines R-HSA-380108",
+          "ig_contribution": 0.02123
+        }
+      ],
+      "top_5_resistance_pathways": [
+        {
+          "pathway": "KEGG::Th1 and Th2 cell differentiation",
+          "ig_contribution": -0.04894
+        },
+        {
+          "pathway": "HALLMARK::TNF-alpha Signaling via NF-kB",
+          "ig_contribution": -0.03581
+        },
+        {
+          "pathway": "KEGG::Toll-like receptor signaling pathway",
+          "ig_contribution": -0.02491
+        },
+        {
+          "pathway": "KEGG::TNF signaling pathway",
+          "ig_contribution": -0.02396
+        },
+        {
+          "pathway": "REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789",
+          "ig_contribution": -0.01785
+        }
+      ],
+      "aml_venetoclax_apoptosis_axis": {
+        "BCL2_rank": 0.9131,
+        "MCL1_rank": 0.9828,
+        "BCL2L1_BCLxL_rank": 0.8725,
+        "MECOM_EVI1_rank": 0.3824,
+        "BCL2_minus_MCL1": -0.0697,
+        "BCL2_minus_BCL2L1": 0.0406,
+        "clinical_note": "For AML HMA+Venetoclax regimens, HMA-monotherapy scores do not transfer directly (regimen inversion); acute apoptosis priming (BCL2-MCL1, BCL2-BCL2L1, MECOM) dominates. Research-use only; locked thresholds should not be used to withhold therapy."
+      }
+    },
+    "bm_microenvironment_deconvolution": {
+      "bm_HSC_HSPC": 0.0,
+      "bm_Prog": 0.2343,
+      "bm_GMP": 0.4632,
+      "bm_ProMono": 0.0,
+      "bm_Mono_Myeloid": 0.0,
+      "bm_cDC_pDC": 0.0,
+      "bm_Erythroid": 0.0211,
+      "bm_T_cell": 0.0,
+      "bm_CTL_CD8": 0.0,
+      "bm_NK_cell": 0.0,
+      "bm_B_cell": 0.2814,
+      "bm_Plasma": 0.0,
+      "HSPC_purity": 0.6975,
+      "Mono_burden": 0.0,
+      "log2_LSC_vs_Mono": 4.6106,
+      "Lymphoid_TNK": 0.0
+    }
+  },
+  "BeatAML2_HMA_mono_BA2636R": {
+    "sample_id": "BeatAML2_HMA_mono_BA2636R",
+    "canonical_gene_coverage_pct": 100.0,
+    "detected_input_scale": "Linear Counts / TPM (converted to CPM + log2(CPM+1))",
+    "prediction": {
+      "MyeloHMA_Net_Final_prob": 0.2349,
+      "MyeloHMA_PathTransformer_prob": 0.2621,
+      "ensemble_uncertainty_SD": 0.045,
+      "locked_threshold_Final": 0.497,
+      "locked_threshold_PathTransformer": 0.4636,
+      "predicted_class": "Resistant-like (High Confidence)",
+      "top_5_pro_sensitivity_pathways": [
+        {
+          "pathway": "HALLMARK::Cholesterol Homeostasis",
+          "ig_contribution": 0.01465
+        },
+        {
+          "pathway": "HALLMARK::Apical Junction",
+          "ig_contribution": 0.01461
+        },
+        {
+          "pathway": "HALLMARK::Pancreas Beta Cells",
+          "ig_contribution": 0.01337
+        },
+        {
+          "pathway": "KEGG::Autophagy",
+          "ig_contribution": 0.01226
+        },
+        {
+          "pathway": "KEGG::Human T-cell leukemia virus 1 infection",
+          "ig_contribution": 0.01195
+        }
+      ],
+      "top_5_resistance_pathways": [
+        {
+          "pathway": "KEGG::Amino sugar and nucleotide sugar metabolism",
+          "ig_contribution": -0.01224
+        },
+        {
+          "pathway": "HALLMARK::Xenobiotic Metabolism",
+          "ig_contribution": -0.0113
+        },
+        {
+          "pathway": "KEGG::Toll-like receptor signaling pathway",
+          "ig_contribution": -0.01116
+        },
+        {
+          "pathway": "KEGG::Th1 and Th2 cell differentiation",
+          "ig_contribution": -0.00983
+        },
+        {
+          "pathway": "KEGG::Adipocytokine signaling pathway",
+          "ig_contribution": -0.00866
+        }
+      ],
+      "aml_venetoclax_apoptosis_axis": {
+        "BCL2_rank": 0.8524,
+        "MCL1_rank": 0.9956,
+        "BCL2L1_BCLxL_rank": 0.841,
+        "MECOM_EVI1_rank": 0.0836,
+        "BCL2_minus_MCL1": -0.1432,
+        "BCL2_minus_BCL2L1": 0.0114,
+        "clinical_note": "For AML HMA+Venetoclax regimens, HMA-monotherapy scores do not transfer directly (regimen inversion); acute apoptosis priming (BCL2-MCL1, BCL2-BCL2L1, MECOM) dominates. Research-use only; locked thresholds should not be used to withhold therapy."
+      }
+    },
+    "bm_microenvironment_deconvolution": {
+      "bm_HSC_HSPC": 0.0145,
+      "bm_Prog": 0.1479,
+      "bm_GMP": 0.0,
+      "bm_ProMono": 0.0,
+      "bm_Mono_Myeloid": 0.3527,
+      "bm_cDC_pDC": 0.4351,
+      "bm_Erythroid": 0.0,
+      "bm_T_cell": 0.0,
+      "bm_CTL_CD8": 0.0,
+      "bm_NK_cell": 0.0,
+      "bm_B_cell": 0.0499,
+      "bm_Plasma": 0.0,
+      "HSPC_purity": 0.1623,
+      "Mono_burden": 0.3527,
+      "log2_LSC_vs_Mono": -1.0734,
+      "Lymphoid_TNK": 0.0
+    }
+  }
+}

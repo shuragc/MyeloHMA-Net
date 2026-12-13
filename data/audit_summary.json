@@ -1,0 +1,1349 @@
+{
+  "geo_series": [
+    {
+      "matrix_file": "GSE155431_series_matrix.txt.gz",
+      "series_title": "Fatty acid metabolism mediates venetoclax resistance in acute myeloid leukemia stem cells",
+      "platform_id": "GPL16791",
+      "n_samples": 9,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "cell type",
+        "disease state",
+        "sub-fraction",
+        "group"
+      ],
+      "characteristics_summary": {
+        "cell type": {
+          "Primary AML cells": 9
+        },
+        "disease state": {
+          "AML": 9
+        },
+        "sub-fraction": {
+          "ROSlow enriched LSCs": 9
+        },
+        "group": {
+          "non progressor": 6,
+          "progressor": 3
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE155431_clinical.csv",
+      "category": "aml_hma_transfer",
+      "accession": "GSE155431",
+      "suppl_files": [
+        {
+          "name": "GSE155431_responder_non_responder_genecounts_FAO.txt.gz",
+          "size_mb": 0.73
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE156008_series_matrix.txt.gz",
+      "series_title": "Fatty acid metabolism mediates venetoclax resistance in acute myeloid leukemia stem  cells",
+      "platform_id": "GPL16791",
+      "n_samples": 24,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "description_4",
+        "platform_id",
+        "cell type",
+        "sub-fraction"
+      ],
+      "characteristics_summary": {
+        "cell type": {
+          "Primary human AML patient specimen": 24
+        },
+        "sub-fraction": {
+          "LSCs": 24
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE156008_clinical.csv",
+      "category": "aml_hma_transfer",
+      "accession": "GSE156008",
+      "suppl_files": [
+        {
+          "name": "GSE156008_MB_RNAseq_geo.txt.gz",
+          "size_mb": 1.29
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE272173_series_matrix.txt.gz",
+      "series_title": "Molecular profiling of pre-and post-5-azacytidine myelodysplastic syndrome samples identifies predictors of response",
+      "platform_id": "GPL20301",
+      "n_samples": 34,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "tissue",
+        "cell line",
+        "cell type",
+        "treatment"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 34
+        },
+        "cell line": {
+          "Bone marrow mononuclear cells (BMMCs)": 34
+        },
+        "cell type": {
+          "CD34+ HSPC": 34
+        },
+        "treatment": {
+          "no treatment": 20,
+          "AZA treatment": 14
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE272173_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE272173",
+      "suppl_files": [
+        {
+          "name": "GSE272173_count.txt.gz",
+          "size_mb": 1.66
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE274999_series_matrix.txt.gz",
+      "series_title": "Clinical response to azacitidine in MDS is associated with distinct DNA methylation changes in HSPCs [RNA-Seq]",
+      "platform_id": "GPL24676",
+      "n_samples": 52,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "tissue",
+        "cell type",
+        "disease",
+        "group",
+        "treatment"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone Marrow": 52
+        },
+        "cell type": {
+          "CD34+ HSPC": 52
+        },
+        "disease": {
+          "MDS": 34,
+          "AML": 12,
+          "CMML": 6
+        },
+        "group": {
+          "responder": 30,
+          "non-responder": 22
+        },
+        "treatment": {
+          "Diagnosis": 18,
+          "injected azacitidine x 7 days": 18,
+          "injected azacitidine x 6 cycles plus with no drug": 8,
+          "oral azacitidine x 21 days": 8
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE274999_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE274999",
+      "suppl_files": [
+        {
+          "name": "GSE274999_oralAZA-STAR-counts.txt.gz",
+          "size_mb": 7.17
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE281562-GPL11154_series_matrix.txt.gz",
+      "series_title": "Unique epigenomic signatures identify biologically significant subtypes of MDS and predict response to azacytidine [RNA-Seq]",
+      "platform_id": "GPL21290",
+      "n_samples": 33,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "tissue",
+        "cell line",
+        "individual",
+        "age",
+        "sex",
+        "responder",
+        "genotype"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 33
+        },
+        "cell line": {
+          "CD34+": 33
+        },
+        "individual": {
+          "MDS patient": 27,
+          "<NA>": 6
+        },
+        "age": {
+          "_unique_values": 19,
+          "_top5": {
+            "70": 4,
+            "78": 4,
+            "81": 3,
+            "76": 2,
+            "73": 2
+          }
+        },
+        "sex": {
+          "Male": 15,
+          "Female": 11,
+          "<NA>": 7
+        },
+        "responder": {
+          "NonResp": 18,
+          "Responder": 8,
+          "<NA>": 7
+        },
+        "genotype": {
+          "<NA>": 27,
+          "Healthy": 6
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE281562-GPL11154_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE281562",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.01
+        },
+        {
+          "name": "GSE281562_RAW.tar",
+          "size_mb": 22.76
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE281562-GPL21290_series_matrix.txt.gz",
+      "series_title": "Unique epigenomic signatures identify biologically significant subtypes of MDS and predict response to azacytidine [RNA-Seq]",
+      "platform_id": "GPL21290",
+      "n_samples": 50,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "tissue",
+        "cell line",
+        "individual",
+        "age",
+        "sex",
+        "responder"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 50
+        },
+        "cell line": {
+          "CD34+": 50
+        },
+        "individual": {
+          "MDS patient": 50
+        },
+        "age": {
+          "_unique_values": 31,
+          "_top5": {
+            "65": 3,
+            "70": 3,
+            "54": 3,
+            "76": 3,
+            "79": 3
+          }
+        },
+        "sex": {
+          "Male": 36,
+          "Female": 14
+        },
+        "responder": {
+          "NonResp": 33,
+          "Responder": 17
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE281562-GPL21290_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE281562",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.01
+        },
+        {
+          "name": "GSE281562_RAW.tar",
+          "size_mb": 22.76
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE61162_series_matrix.txt.gz",
+      "series_title": "Specific molecular signatures underlie response to decitabine in CMML [RNA-seq]",
+      "platform_id": "GPL11154",
+      "n_samples": 14,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "cell type",
+        "resonse to decitabine",
+        "type of chronic myelomonocytic leukemia",
+        "cytogenetics",
+        "mutation",
+        "age",
+        "gender",
+        "response to decitabine"
+      ],
+      "characteristics_summary": {
+        "cell type": {
+          "bone marrow mononuclear cells (BM MNC)": 14
+        },
+        "resonse to decitabine": {
+          "responder": 7,
+          "non-responder": 5,
+          "<NA>": 2
+        },
+        "type of chronic myelomonocytic leukemia": {
+          "CMML-1": 10,
+          "CMML-2": 4
+        },
+        "cytogenetics": {
+          "46,XY": 3,
+          "46,XX": 2,
+          "46XY": 2,
+          "47xx +8; 46 x, tr(x;2)(p23;q34); 46xx": 1,
+          "46XX": 1,
+          "46xy 2/10 46xy t(3;14),t(11;20)8/10": 1,
+          "46,XX[21]": 1,
+          "non methaphasis": 1,
+          "5q-,+8": 1,
+          "46 XY": 1
+        },
+        "mutation": {
+          "mutant": 13,
+          "wild type": 1
+        },
+        "age": {
+          "73": 3,
+          "71": 2,
+          "67": 2,
+          "78": 2,
+          "64": 1,
+          "70": 1,
+          "65": 1,
+          "76": 1,
+          "53": 1
+        },
+        "gender": {
+          "male": 9,
+          "female": 5
+        },
+        "response to decitabine": {
+          "<NA>": 12,
+          "non-responder": 1,
+          "responder": 1
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE61162_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE61162",
+      "suppl_files": [
+        {
+          "name": "GSE61162_RPKM_samples.txt.gz",
+          "size_mb": 1.3
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE76203_series_matrix.txt.gz",
+      "series_title": "Integrative genomics identifies the molecular basis of resistance to Azacytidine therapy in Myelodysplastic Syndromes",
+      "platform_id": "GPL11154",
+      "n_samples": 33,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "treatment stage",
+        "tissue",
+        "cell type",
+        "phenotype"
+      ],
+      "characteristics_summary": {
+        "treatment stage": {
+          "Pre-treatment": 19,
+          "Cycle 6 day 28 (C6d28)": 14
+        },
+        "tissue": {
+          "bone marrow": 33
+        },
+        "cell type": {
+          "CD34+": 33
+        },
+        "phenotype": {
+          "AZA Responder": 22,
+          "AZA Non-Responder": 11
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE76203_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE76203",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.0
+        },
+        {
+          "name": "GSE76203_RAW.tar",
+          "size_mb": 8.2
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE77750_series_matrix.txt.gz",
+      "series_title": "Identification of genes that may predict response to azacitidine treatment.",
+      "platform_id": "GPL10558",
+      "n_samples": 42,
+      "n_expr_rows": 47323,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "gender",
+        "age",
+        "diagnosis"
+      ],
+      "characteristics_summary": {
+        "gender": {
+          "male": 18,
+          "female": 14,
+          "<NA>": 10
+        },
+        "age": {
+          "_unique_values": 16,
+          "_top5": {
+            "<NA>": 10,
+            "67": 4,
+            "68": 3,
+            "65": 3,
+            "64": 3
+          }
+        },
+        "diagnosis": {
+          "RAEB2": 15,
+          "AML with MRC": 10,
+          "healthy control": 10,
+          "CMML": 3,
+          "RAEB1": 3,
+          "RCMD": 1
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE77750_clinical.csv",
+      "category": "mds_hma_labeled",
+      "accession": "GSE77750",
+      "suppl_files": []
+    },
+    {
+      "matrix_file": "GSE111085_series_matrix.txt.gz",
+      "series_title": "Distinct Transcriptomic and Exomic Abnormalities within Myelodysplastic Syndrome Marrow Cells",
+      "platform_id": "GPL11154",
+      "n_samples": 67,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "description_4",
+        "description_5",
+        "platform_id",
+        "cell type",
+        "disease status",
+        "myelodysplastic syndrome stage"
+      ],
+      "characteristics_summary": {
+        "cell type": {
+          "CD34+ hematopoietic stem cells": 67
+        },
+        "disease status": {
+          "Myelodysplastic syndrome": 44,
+          "Healthy": 23
+        },
+        "myelodysplastic syndrome stage": {
+          "sMDS": 24,
+          "<NA>": 23,
+          "tMDS": 20
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE111085_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE111085",
+      "suppl_files": [
+        {
+          "name": "GSE111085_MDS_genes_edgeR.txt.gz",
+          "size_mb": 7.35
+        },
+        {
+          "name": "GSE111085_MDS_isoform_fpkm.txt.gz",
+          "size_mb": 7.5
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE114922_series_matrix.txt.gz",
+      "series_title": "RNA sequencing of bone marrow CD34+ hematopoietic stem and progenitor cells from patients with myelodysplastic syndrome and healthy controls",
+      "platform_id": "GPL20301",
+      "n_samples": 131,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "description_4",
+        "description_5",
+        "platform_id",
+        "tissue",
+        "cell type",
+        "disease status",
+        "sf3b1 mutational status",
+        "srsf2 mutational status",
+        "u2af1 mutational status",
+        "zrsr2 mutational status",
+        "patient id",
+        "gender"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "bone marrow": 131
+        },
+        "cell type": {
+          "CD34+ hematopoietic stem/progenitor cells": 90,
+          "Monocytic precursor": 16,
+          "Erythroid precursor": 13,
+          "Granulocytic precursor": 12
+        },
+        "disease status": {
+          "Myelodysplastic Syndrome": 109,
+          "Healthy": 22
+        },
+        "sf3b1 mutational status": {
+          "WT": 85,
+          "MUT": 46
+        },
+        "srsf2 mutational status": {
+          "WT": 114,
+          "MUT": 17
+        },
+        "u2af1 mutational status": {
+          "WT": 84,
+          "<NA>": 41,
+          "MUT": 6
+        },
+        "zrsr2 mutational status": {
+          "WT": 90,
+          "<NA>": 41
+        },
+        "patient id": {
+          "_unique_values": 106,
+          "_top5": {
+            "MDS163": 3,
+            "MDS155": 3,
+            "MDS189": 3,
+            "HBM187": 3,
+            "HBM160": 3
+          }
+        },
+        "gender": {
+          "<NA>": 123,
+          "Female": 5,
+          "Male": 3
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE114922_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE114922",
+      "suppl_files": [
+        {
+          "name": "GSE114922_Count_table.txt.gz",
+          "size_mb": 3.98
+        },
+        {
+          "name": "GSE114922_Count_table_fractions.txt.gz",
+          "size_mb": 1.7
+        },
+        {
+          "name": "GSE114922_CPM_table.txt.gz",
+          "size_mb": 17.54
+        },
+        {
+          "name": "GSE114922_CPM_table_fractions.txt.gz",
+          "size_mb": 5.95
+        },
+        {
+          "name": "GSE114922_TPM_table.txt.gz",
+          "size_mb": 20.32
+        },
+        {
+          "name": "GSE114922_TPM_table_fractions.txt.gz",
+          "size_mb": 7.0
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE15061_series_matrix.txt.gz",
+      "series_title": "Gene array prediction of AML transformation in MDS",
+      "platform_id": "GPL570",
+      "n_samples": 870,
+      "n_expr_rows": 54675,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "disease state"
+      ],
+      "characteristics_summary": {
+        "disease state": {
+          "AML": 404,
+          "MDS": 328,
+          "none-of-the-targets": 138
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE15061_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE15061",
+      "suppl_files": []
+    },
+    {
+      "matrix_file": "GSE159543_series_matrix.txt.gz",
+      "series_title": "Transcriptome of ASXL1-mutant and ASXL1-wildtype chronic myelomonocytic leukemia",
+      "platform_id": "GPL20301",
+      "n_samples": 14,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "tissue",
+        "cell selection",
+        "disease state"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 14
+        },
+        "cell selection": {
+          "Ficoll-gradient selected mononuclear cells": 14
+        },
+        "disease state": {
+          "ASXL1-wildtype": 7,
+          "ASXL1-mutant": 7
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE159543_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE159543",
+      "suppl_files": [
+        {
+          "name": "GSE159543_raw_feature_counts.txt.gz",
+          "size_mb": 5.72
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE183328_series_matrix.txt.gz",
+      "series_title": "The transcription factor DDIT3 is a Potential Driver of Dyserythropoiesis in Myelodysplastic Syndromes",
+      "platform_id": "GPL18573",
+      "n_samples": 61,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "tissue",
+        "condition",
+        "facs gating",
+        "initial facs gating prior to cell culture",
+        "plasmid used for trasduction of cells",
+        "time of ex vivo cell expansion",
+        "time of ex vivo erythroid differentiation",
+        "facs gating prior to rna-seq"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 61
+        },
+        "condition": {
+          "Young healthy donor": 17,
+          "Untreated MDS patient": 12,
+          "Healthy cells, Control": 9,
+          "Healthy cells, DDIT3 overexpression": 9,
+          "Elderly healthy donor": 8,
+          "MDS cells, DDIT3 knockdown": 4,
+          "MDS cells, Control": 2
+        },
+        "facs gating": {
+          "CD34+ CD38- CD90+ CD45RA-": 37,
+          "<NA>": 24
+        },
+        "initial facs gating prior to cell culture": {
+          "<NA>": 37,
+          "CD34+": 20,
+          "CD34+ CD38- CD90+ CD45RA-": 4
+        },
+        "plasmid used for trasduction of cells": {
+          "<NA>": 37,
+          "pCDH-MCS-T2A-copGFP-MSCV": 9,
+          "pCDH-MCS-T2A-copGFP-MSCV-DDIT3": 9,
+          "pSIH1-H1-copGFP-Scrambled shRNA": 2,
+          "pSIH1-H1-copGFP-DDIT3 shRNA#1": 2,
+          "pSIH1-H1-copGFP-DDIT3 shRNA#2": 2
+        },
+        "time of ex vivo cell expansion": {
+          "<NA>": 37,
+          "2 days": 24
+        },
+        "time of ex vivo erythroid differentiation": {
+          "<NA>": 37,
+          "7 days": 6,
+          "14 days": 5,
+          "None": 4,
+          "4 days": 4,
+          "10 days": 4,
+          "14days": 1
+        },
+        "facs gating prior to rna-seq": {
+          "<NA>": 37,
+          "GFP+": 24
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE183328_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE183328",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.0
+        },
+        {
+          "name": "GSE183328_RAW.tar",
+          "size_mb": 28.43
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE19429_series_matrix.txt.gz",
+      "series_title": "Expression data from bone marrow CD34+ cells of MDS patients and healthy controls",
+      "platform_id": "GPL570",
+      "n_samples": 200,
+      "n_expr_rows": 54675,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "tissue type",
+        "cell type",
+        "disease status",
+        "disease subtype",
+        "genome/variation"
+      ],
+      "characteristics_summary": {
+        "tissue type": {
+          "bone marrow": 200
+        },
+        "cell type": {
+          "CD34+ hematopoietic stem cells (HSC)": 200
+        },
+        "disease status": {
+          "myelodysplastic syndromes (MDS)": 183,
+          "healthy control": 17
+        },
+        "disease subtype": {
+          "refractory anemia (RA)": 55,
+          "refractory anemia with ringed sideroblasts (RARS)": 48,
+          "refractory anemia with excess blasts 2 (RAEB2)": 43,
+          "refractory anemia with excess blasts 1 (RAEB1)": 37,
+          "<NA>": 17
+        },
+        "genome/variation": {
+          "normal": 94,
+          "other": 32,
+          "del5q": 29,
+          "<NA>": 17,
+          "del5q plus other": 12,
+          "del5q plus monosomy7/del7q plus other": 5,
+          "monosomy7/del(7q)": 5,
+          "trisomy8": 5,
+          "del5q plus monosomy7/del7q plus trisomy8 plus other": 1
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE19429_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE19429",
+      "suppl_files": []
+    },
+    {
+      "matrix_file": "GSE58831_series_matrix.txt.gz",
+      "series_title": "Gene expression data from bone marrow CD34+ cells of patients with myelodysplastic syndromes (MDS) and healthy controls",
+      "platform_id": "GPL570",
+      "n_samples": 176,
+      "n_expr_rows": 54675,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "description_4",
+        "platform_id",
+        "tissue",
+        "cell type",
+        "disease status"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "bone marrow": 176
+        },
+        "cell type": {
+          "bone marrow CD34+ cells": 176
+        },
+        "disease status": {
+          "MDS": 159,
+          "Healthy control": 17
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE58831_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE58831",
+      "suppl_files": []
+    },
+    {
+      "matrix_file": "GSE63569_series_matrix.txt.gz",
+      "series_title": "RNA sequencing of bone marrow CD34+ cells from myelodysplastic syndrome patients with and without SF3B1 mutation and from healthy controls",
+      "platform_id": "GPL11154",
+      "n_samples": 17,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "cell type",
+        "disease status",
+        "mds subtype",
+        "sf3b1 status"
+      ],
+      "characteristics_summary": {
+        "cell type": {
+          "bone marrow CD34+ cells": 17
+        },
+        "disease status": {
+          "myelodysplastic syndromes (MDS)": 12,
+          "healthy": 5
+        },
+        "mds subtype": {
+          "N/A": 5,
+          "RARS": 4,
+          "RCMD-RS": 4,
+          "RCMD": 4
+        },
+        "sf3b1 status": {
+          "mutated": 8,
+          "N/A": 5,
+          "wildtype": 4
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE63569_clinical.csv",
+      "category": "myeloid_pretrain",
+      "accession": "GSE63569",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.0
+        },
+        {
+          "name": "GSE63569_RAW.tar",
+          "size_mb": 17.77
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE116256-GPL18573_series_matrix.txt.gz",
+      "series_title": "Single-cell RNA-seq reveals AML hierarchies relevant to disease progression and immunity",
+      "platform_id": "GPL24106",
+      "n_samples": 80,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "description_4",
+        "platform_id",
+        "gender",
+        "age"
+      ],
+      "characteristics_summary": {
+        "gender": {
+          "M": 56,
+          "F": 24
+        },
+        "age": {
+          "_unique_values": 18,
+          "_top5": {
+            "70": 10,
+            "26": 10,
+            "74": 8,
+            "32": 6,
+            "54": 6
+          }
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE116256-GPL18573_clinical.csv",
+      "category": "scrna_deconv_ref",
+      "accession": "GSE116256",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.01
+        },
+        {
+          "name": "GSE116256_RAW.tar",
+          "size_mb": 69.85
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE116256-GPL24106_series_matrix.txt.gz",
+      "series_title": "Single-cell RNA-seq reveals AML hierarchies relevant to disease progression and immunity",
+      "platform_id": "GPL24106",
+      "n_samples": 3,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "gender",
+        "age"
+      ],
+      "characteristics_summary": {
+        "gender": {
+          "F": 2,
+          "M": 1
+        },
+        "age": {
+          "74": 1,
+          "54": 1,
+          "26": 1
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE116256-GPL24106_clinical.csv",
+      "category": "scrna_deconv_ref",
+      "accession": "GSE116256",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.01
+        },
+        {
+          "name": "GSE116256_RAW.tar",
+          "size_mb": 69.85
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE137429_series_matrix.txt.gz",
+      "series_title": "Single Cell sequencing analysis of Bone Marrow samples",
+      "platform_id": "GPL18573",
+      "n_samples": 10,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "tissue",
+        "genotype",
+        "sampletype"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 10
+        },
+        "genotype": {
+          "Male": 10
+        },
+        "sampletype": {
+          "Case": 6,
+          "Control": 4
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE137429_clinical.csv",
+      "category": "scrna_deconv_ref",
+      "accession": "GSE137429",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.0
+        },
+        {
+          "name": "GSE137429_RAW.tar",
+          "size_mb": 87.72
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE178840_series_matrix.txt.gz",
+      "series_title": "Next Generation Sequencing analysis to compare expression patterns of myeloid progenitors in healthy donors and MDS patients",
+      "platform_id": "GPL20301",
+      "n_samples": 51,
+      "n_expr_rows": 0,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "tissue",
+        "age",
+        "genotype",
+        "cell type"
+      ],
+      "characteristics_summary": {
+        "tissue": {
+          "Bone marrow": 51
+        },
+        "age": {
+          "_unique_values": 23,
+          "_top5": {
+            "61": 6,
+            "71": 3,
+            "73": 3,
+            "76": 3,
+            "77": 3
+          }
+        },
+        "genotype": {
+          "Male": 36,
+          "Female": 15
+        },
+        "cell type": {
+          "CMPs": 26,
+          "GMPs": 25
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE178840_clinical.csv",
+      "category": "scrna_deconv_ref",
+      "accession": "GSE178840",
+      "suppl_files": [
+        {
+          "name": "filelist.txt",
+          "size_mb": 0.0
+        },
+        {
+          "name": "GSE178840_RAW.tar",
+          "size_mb": 4.44
+        }
+      ]
+    },
+    {
+      "matrix_file": "GSE102976_series_matrix.txt.gz",
+      "series_title": "Lenalidomide-mediated erythroid improvement in non-del(5q) myelodysplastic syndromes is associated with bone marrow immuno-remodeling [Affymetrix]",
+      "platform_id": "GPL16686",
+      "n_samples": 74,
+      "n_expr_rows": 53427,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "platform_id",
+        "sample type",
+        "cell type",
+        "response to lenalidomide"
+      ],
+      "characteristics_summary": {
+        "sample type": {
+          "screening sample": 50,
+          "follow up sample": 24
+        },
+        "cell type": {
+          "Bone marrow mononuclear cells": 74
+        },
+        "response to lenalidomide": {
+          "Non responder": 39,
+          "Responder": 35
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE102976_clinical.csv",
+      "category": "stability_and_specificity",
+      "accession": "GSE102976",
+      "suppl_files": []
+    },
+    {
+      "matrix_file": "GSE138696_series_matrix.txt.gz",
+      "series_title": "Gene expression data of serially sorted primary AML patient blasts prior and after treatment with the DNMT inhibitor decitabine (DAC)",
+      "platform_id": "GPL17586",
+      "n_samples": 80,
+      "n_expr_rows": 70348,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "description_4",
+        "platform_id",
+        "disease state",
+        "individual",
+        "treatment",
+        "time",
+        "tissue"
+      ],
+      "characteristics_summary": {
+        "disease state": {
+          "AML": 80
+        },
+        "individual": {
+          "_unique_values": 14,
+          "_top5": {
+            "Patient #01": 6,
+            "Patient #03": 6,
+            "Patient #05": 6,
+            "Patient #06": 6,
+            "Patient #07": 6
+          }
+        },
+        "treatment": {
+          "control": 40,
+          "decitabine (DAC)": 40
+        },
+        "time": {
+          "day 0": 40,
+          "day 8": 40
+        },
+        "tissue": {
+          "peripheral blood": 80
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE138696_clinical.csv",
+      "category": "stability_and_specificity",
+      "accession": "GSE138696",
+      "suppl_files": []
+    },
+    {
+      "matrix_file": "GSE40442_series_matrix.txt.gz",
+      "series_title": "Gene expression profiling in primary AML cells treated with decitabine and cytarabine",
+      "platform_id": "GPL5188",
+      "n_samples": 67,
+      "n_expr_rows": 877986,
+      "clinical_columns": [
+        "title",
+        "source_name_ch1",
+        "organism_ch1",
+        "description",
+        "platform_id",
+        "disease status",
+        "tissue",
+        "cultured",
+        "treatment",
+        "aml sample identifier",
+        "treatment duration",
+        "treatment dosage"
+      ],
+      "characteristics_summary": {
+        "disease status": {
+          "acute myeloid leukemia (AML)": 67
+        },
+        "tissue": {
+          "bone marrow": 67
+        },
+        "cultured": {
+          "yes": 50,
+          "no": 17
+        },
+        "treatment": {
+          "none": 17,
+          "DMSO vehicle (mock)": 17,
+          "decitabine (DAC)": 17,
+          "cytarabine (AraC)": 16
+        },
+        "aml sample identifier": {
+          "_unique_values": 18,
+          "_top5": {
+            "410324": 4,
+            "632729": 4,
+            "721214": 4,
+            "737451": 4,
+            "775109": 4
+          }
+        },
+        "treatment duration": {
+          "3 days": 50,
+          "<NA>": 17
+        },
+        "treatment dosage": {
+          "<NA>": 34,
+          "100 nM": 33
+        }
+      },
+      "exported_csv": "D:\\onedrive\\01-研究\\2026-24 MN-HMA prediction\\data\\non_sequencing\\clinical_metadata\\GSE40442_clinical.csv",
+      "category": "stability_and_specificity",
+      "accession": "GSE40442",
+      "suppl_files": []
+    }
+  ],
+  "other_dirs": [
+    {
+      "dir": "data\\raw\\aml_hma_transfer\\BeatAML2",
+      "files": [
+        {
+          "name": "beataml_drug_families.xlsx",
+          "size_mb": 0.06
+        },
+        {
+          "name": "beataml_probit_curve_fits_v4_dbgap.txt",
+          "size_mb": 9.9
+        },
+        {
+          "name": "beataml_waves1to4_counts_dbgap.txt",
+          "size_mb": 116.81
+        },
+        {
+          "name": "beataml_waves1to4_sample_mapping.xlsx",
+          "size_mb": 0.07
+        },
+        {
+          "name": "beataml_wes_wv1to4_mutations_dbgap.txt",
+          "size_mb": 3.5
+        },
+        {
+          "name": "beataml_wv1to4_clinical.xlsx",
+          "size_mb": 0.47
+        }
+      ]
+    },
+    {
+      "dir": "data\\raw\\aml_hma_transfer\\Zenodo_17777357_VenHMA",
+      "files": [
+        {
+          "name": "File1_Cohort_annotation_113pts.xlsx",
+          "size_mb": 0.03
+        },
+        {
+          "name": "File2_Log2CPM_filteredgenes_74pts.xlsx",
+          "size_mb": 11.38
+        },
+        {
+          "name": "Raw_RNAseq_data.zip",
+          "size_mb": 49.1
+        },
+        {
+          "name": "record_metadata.json",
+          "size_mb": 0.0
+        }
+      ]
+    },
+    {
+      "dir": "data\\non_sequencing\\pathway_priors",
+      "files": [
+        {
+          "name": "GO_Biological_Process_2023.gmt",
+          "size_mb": 1.31
+        },
+        {
+          "name": "HMA29_Guo2026_weights.json",
+          "size_mb": 0.0
+        },
+        {
+          "name": "KEGG_2021_Human.gmt",
+          "size_mb": 0.2
+        },
+        {
+          "name": "LSC17_Ng2016_weights.json",
+          "size_mb": 0.0
+        },
+        {
+          "name": "MSigDB_Hallmark_2020.gmt",
+          "size_mb": 0.04
+        },
+        {
+          "name": "Reactome_2022.gmt",
+          "size_mb": 0.74
+        },
+        {
+          "name": "WikiPathway_2023_Human.gmt",
+          "size_mb": 0.27
+        }
+      ]
+    },
+    {
+      "dir": "data\\non_sequencing\\gene_annotations",
+      "files": [
+        {
+          "name": "GPL10558.soft.gz",
+          "size_mb": 72.3
+        },
+        {
+          "name": "GPL16686.soft.gz",
+          "size_mb": 3.85
+        },
+        {
+          "name": "GPL17586.soft.gz",
+          "size_mb": 178.14
+        },
+        {
+          "name": "GPL5188.soft.gz",
+          "size_mb": 289.45
+        },
+        {
+          "name": "GPL570.soft.gz",
+          "size_mb": 81.53
+        },
+        {
+          "name": "hgnc_complete_set.txt",
+          "size_mb": 16.28
+        },
+        {
+          "name": "platformMap.csv",
+          "size_mb": 0.01
+        }
+      ]
+    }
+  ]
+}
