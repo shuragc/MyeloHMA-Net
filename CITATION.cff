@@ -10,6 +10,16 @@ authors:
   - family-names: "Guo"
     given-names: "Chao"
     email: "guochao@cjfh.org.cn"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+  - family-names: "Gao"
+    given-names: "Ya-yue"
+    email: "gaoyayue19@163.com"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+  - family-names: "Li"
+    given-names: "Zhen-ling"
+    email: "lizhenling03@163.com"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
 keywords:
   - myelodysplastic syndromes
   - acute myeloid leukemia

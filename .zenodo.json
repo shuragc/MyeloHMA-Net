@@ -5,7 +5,16 @@
   "creators": [
     {
       "name": "Guo, Chao",
-      "affiliation": "Department of Hematology / Translational Oncology"
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital",
+      "orcid": "0000-0003-3729-4594"
+    },
+    {
+      "name": "Gao, Ya-yue",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
+    },
+    {
+      "name": "Li, Zhen-ling",
+      "affiliation": "Department of Hematology, China-Japan Friendship Hospital"
     }
   ],
   "license": "MIT",
